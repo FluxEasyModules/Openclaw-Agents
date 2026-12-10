@@ -21,3 +21,42 @@ agents/<agent>/   AGENTS.md · SOUL.md · IDENTITY.md · USER.md
 ```
 
 Private working files (memory, dreams, reviews, reports, specs) are deliberately excluded via `.gitignore`.
+
+## Special notes for Orion (main agent)
+
+Orion is the systemAgent
+```
+"agents": {
+    "defaults": {
+      "authInheritance": {
+        "agentId": "main"
+      },
+      "systemAgent": {
+        "agentId": "orion"
+      },
+      ...
+      "subagents": {
+        "delegationMode": "prefer",
+        "maxConcurrent": 2
+      },
+      "maxConcurrent": 2,
+      "thinkingDefault": "medium"
+    },
+...
+```
+
+Orion is the only one with subagents and prefers delegation of tasks
+```
+"subagents": {
+  "allowAgents": [
+    "researcher",
+    "writer",
+    "reviewer",
+    "coder",
+    "ux-designer",
+    "pr-merger"
+  ],
+  "delegationMode": "prefer"
+```
+
+Hope someone will find this useful. Enjoy Openclaw!
