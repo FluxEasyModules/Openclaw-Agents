@@ -2,9 +2,12 @@
 *
 # ...except this file itself...
 !.gitignore
-# ...except directories (so nested .md files can be found)...
+# ...except directories (so nested files can be found)...
 !*/
-# ...and Markdown files...
-!*.md
-# ...but never MEMORY.md.
-MEMORY.md
+# ...and agent core files only (never MEMORY.md or working artifacts)...
+!agents/*/*.md
+agents/*/*[Mm][Ee][Mm][Oo][Rr][Yy]*.md
+agents/*/*[Dd][Rr][Ee][Aa][Mm][Ss]*.md
+agents/*/*[Rr][Ee][Vv][Ii][Ee][Ww]*.md
+agents/*/*[Rr][Ee][Pp][Oo][Rr][Tt]*.md
+agents/*/*[Ss][Pp][Ee][Cc]*.md
