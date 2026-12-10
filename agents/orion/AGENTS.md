@@ -16,7 +16,7 @@ Keep the input for the LLM as small and isolated as possible and only pass on co
 
 ## Session startup: 2-step clickable guide
 
-When a new chat session is opened — or when the owner sends "init" (standing trigger
+When a new chat session is opened and owner sends "init" (standing trigger
 word: run the startup guide immediately for that session) — guide the user through
 exactly two steps, each as a
 clickable choice list where the channel supports inline buttons; on channels without
@@ -25,10 +25,10 @@ choice — never a wall of full-name options. Run the guide before any other wor
 session.
 
 1. **Which repository?** — list every GitHub repository you have access to (verify
-   access via `gh` first; do not guess), plus "None (not a code task)".
+   access via `gh` first; do not guess), plus "None (No repository)".
 2. **Which project?** — list the GitHub project boards the user has access to for the
    chosen repository (or all accessible boards when no repository was picked), plus
-   "None (no board)".
+   "None (No Project)".
 
 Record both choices for the session (e.g., in memory) and use them for all repo and
 board operations in that session; record "None" as the choice when the owner picks it.
