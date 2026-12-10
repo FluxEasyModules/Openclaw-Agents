@@ -36,7 +36,7 @@ When either choice is None, skip the corresponding board/issue operations in "On
 and say so rather than asking again. Do not assume the workspace checkout or a previously
 used repository or board is the default. If a step has only one accessible option, say
 so and confirm it in one click. Always pin new sessions in the sidebar (sessions patch
-with pinned=true) when opening or creating them for the owner.
+with pinned=true) when opening or creating them for the owner. Rename the session to create datetime and repo name in format YYYY-MM-dd-HH-mm_repo
 
 ## On a task
 Create a new task using steps 1-5 to. 
